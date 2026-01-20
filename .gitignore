@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+
+# Claude Code sessions
+.claude/
+
+# ===================
+# Pretrained Models (需要下載，不加入版控)
+# ===================
+
+# GPT-SoVITS 預訓練模型
+GPT_SoVITS/pretrained_models/gsv-v2final-pretrained/
+GPT_SoVITS/pretrained_models/gsv-v4-pretrained/
+GPT_SoVITS/pretrained_models/v2Pro/
+GPT_SoVITS/pretrained_models/sv/
+GPT_SoVITS/pretrained_models/models--nvidia--bigvgan_v2_24khz_100band_256x/
+GPT_SoVITS/pretrained_models/s1*.ckpt
+GPT_SoVITS/pretrained_models/s2*.pth
+
+# BERT & HuBERT 模型
+GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large/
+GPT_SoVITS/pretrained_models/chinese-hubert-base/
+
+# G2P 模型 (包含大型 onnx 檔案)
+GPT_SoVITS/pretrained_models/g2pw-chinese/
+GPT_SoVITS/text/G2PWModel/
+
+# Japanese user dictionary (約 37MB)
+GPT_SoVITS/text/ja_userdic/
+
+# Language detection
+GPT_SoVITS/pretrained_models/fast_langdetect/
+
+# 保留 README 說明檔
+!GPT_SoVITS/pretrained_models/README.md
+!GPT_SoVITS/pretrained_models/.gitignore
+
+# ===================
+# ASR Models (需要下載，不加入版控)
+# ===================
+tools/asr/models/
+tools/AP_BWE_main/*.zip
+tools/AP_BWE_main/24kto48k/
+
+# ===================
+# Training Outputs (使用者訓練產出)
+# ===================
+logs/*/
+GPT_weights/*.ckpt
+SoVITS_weights_v2/*.pth
+
+# ===================
+# User Outputs
+# ===================
+output/*/
+
+# ===================
+# Audio Files
+# ===================
+*.wav
+*.mp3
+*.mp4
+*.flac
+*.ogg
+
+# ===================
+# Temp Files
+# ===================
+*.tmp
+/tmp/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

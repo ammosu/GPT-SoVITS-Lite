@@ -1,0 +1,85 @@
+# GPT-SoVITS Few-Shot Voice Clone - Minimal Requirements
+# Python 3.10 recommended
+
+# ===================
+# Core ML Framework
+# ===================
+torch>=2.1.0
+torchaudio
+pytorch-lightning>=2.4
+
+# ===================
+# Audio Processing
+# ===================
+librosa==0.10.2
+scipy
+soundfile
+ffmpeg-python
+av>=11
+
+# ===================
+# Transformers & NLP
+# ===================
+transformers>=4.43,<=4.50
+x_transformers
+
+# ===================
+# ASR (Speech Recognition)
+# ===================
+funasr==1.0.27
+modelscope
+
+# ===================
+# Chinese Text Processing
+# ===================
+pypinyin
+jieba
+jieba_fast
+cn2an
+opencc
+g2p_en
+
+# ===================
+# Multi-language Support (Optional)
+# ===================
+# Japanese
+pyopenjtalk>=0.4.1
+
+# Korean
+g2pk2
+ko_pron
+
+# Cantonese
+ToJyutping
+
+# Language Detection
+fast_langdetect>=0.3.1
+split-lang
+
+# ===================
+# Utilities
+# ===================
+numpy<2.0
+numba
+tqdm
+PyYAML
+pydantic<=2.10.6
+sentencepiece
+rotary_embedding_torch
+chardet
+wordsegment
+
+# ===================
+# Training
+# ===================
+tensorboard
+torchmetrics<=1.5
+psutil
+
+# ===================
+# Inference & Vocoder
+# ===================
+onnxruntime
+bigvgan
+peft
+f5-tts
