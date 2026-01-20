@@ -38,7 +38,7 @@
 
 ```bash
 # 克隆專案
-git clone https://github.com/your-repo/GPT-SoVITS-Lite.git
+git clone https://github.com/ammosu/GPT-SoVITS-Lite.git
 cd GPT-SoVITS-Lite
 
 # 建立虛擬環境
@@ -56,7 +56,7 @@ uv pip install -r requirements.txt
 
 ```bash
 # 克隆專案
-git clone https://github.com/your-repo/GPT-SoVITS-Lite.git
+git clone https://github.com/ammosu/GPT-SoVITS-Lite.git
 cd GPT-SoVITS-Lite
 
 # 使用安裝腳本
