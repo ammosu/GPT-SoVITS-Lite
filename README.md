@@ -1,4 +1,4 @@
-# GPT-SoVITS Few-Shot Voice Clone
+# GPT-SoVITS-Lite
 
 這是 [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) 的精簡版本，專注於 **Few-Shot 語音克隆**功能。
 
@@ -38,8 +38,8 @@
 
 ```bash
 # 克隆專案
-git clone https://github.com/your-repo/GPT-SoVITS-FewShot.git
-cd GPT-SoVITS-FewShot
+git clone https://github.com/your-repo/GPT-SoVITS-Lite.git
+cd GPT-SoVITS-Lite
 
 # 建立虛擬環境
 uv venv .venv --python 3.11
@@ -56,8 +56,8 @@ uv pip install -r requirements.txt
 
 ```bash
 # 克隆專案
-git clone https://github.com/your-repo/GPT-SoVITS-FewShot.git
-cd GPT-SoVITS-FewShot
+git clone https://github.com/your-repo/GPT-SoVITS-Lite.git
+cd GPT-SoVITS-Lite
 
 # 使用安裝腳本
 bash install.sh
@@ -152,7 +152,7 @@ python tts_inference.py [選項]
 訓練完成後，會產生以下檔案：
 
 ```
-GPT-SoVITS-FewShot/
+GPT-SoVITS-Lite/
 ├── output/{name}/
 │   ├── {name}_raw.wav      # 原始音頻（已調整音量）
 │   ├── sliced/             # 切片後的音頻

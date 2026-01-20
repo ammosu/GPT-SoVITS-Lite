@@ -1,5 +1,5 @@
 #!/bin/bash
-# GPT-SoVITS Few-Shot Voice Clone - Model Download Script
+# GPT-SoVITS-Lite - Model Download Script
 # Usage: bash download_models.sh [--mirror]
 #   --mirror: Use HuggingFace mirror (hf-mirror.com) for faster download in China
 
@@ -26,7 +26,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR"
 
 echo "================================================"
-echo "GPT-SoVITS Few-Shot Voice Clone - Model Download"
+echo "GPT-SoVITS-Lite - Model Download"
 echo "================================================"
 echo ""
 

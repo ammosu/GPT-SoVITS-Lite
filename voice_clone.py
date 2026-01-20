@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-GPT-SoVITS Few-Shot Voice Clone 自動化腳本
+GPT-SoVITS-Lite 自動化腳本
 
 此腳本提供完整的語音克隆流程，從輸入影片/音頻檔案到訓練完成的 TTS 模型。
 
@@ -871,7 +871,7 @@ def main():
     主函數：解析命令列參數並執行 Voice Clone 流程。
     """
     parser = argparse.ArgumentParser(
-        description="GPT-SoVITS Few-Shot Voice Clone 自動化腳本",
+        description="GPT-SoVITS-Lite 語音克隆自動化腳本",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 範例:
@@ -917,7 +917,7 @@ def main():
     os.makedirs(output_base, exist_ok=True)
 
     print("\n" + "="*60)
-    print("🎙️  GPT-SoVITS Few-Shot Voice Clone")
+    print("🎙️  GPT-SoVITS-Lite 語音克隆")
     print("="*60)
     print(f"輸入檔案: {args.input}")
     print(f"說話者名稱: {args.name}")

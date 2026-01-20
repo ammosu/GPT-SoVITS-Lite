@@ -1,5 +1,5 @@
 #!/bin/bash
-# GPT-SoVITS Few-Shot Voice Clone - Installation Script
+# GPT-SoVITS-Lite - Installation Script
 # Usage: bash install.sh [--cuda <version>] [--mirror]
 #
 # Options:
@@ -33,7 +33,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR"
 
 echo "================================================"
-echo "GPT-SoVITS Few-Shot Voice Clone - Installation"
+echo "GPT-SoVITS-Lite - Installation"
 echo "================================================"
 echo ""
 

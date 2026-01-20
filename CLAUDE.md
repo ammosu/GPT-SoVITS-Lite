@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-GPT-SoVITS Few-Shot Voice Clone - A streamlined implementation of GPT-SoVITS for few-shot voice cloning. Train a voice model from just 3-10 minutes of audio for text-to-speech synthesis.
+GPT-SoVITS-Lite - A streamlined implementation of GPT-SoVITS for few-shot voice cloning. Train a voice model from just 3-10 minutes of audio for text-to-speech synthesis.
 
 **Tech stack:** Python 3.10/3.11, PyTorch 2.1+, PyTorch Lightning, FunASR, FFmpeg
 
